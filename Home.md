@@ -1,0 +1,1 @@
+Projekt bezprzewodowego systemu sterowania grzałką elektryczną, aplikacja służąca do obsługi części elektronicznej.
